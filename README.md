@@ -1,10 +1,10 @@
 # Raw batch practice: rides
 
-Needs Docker Desktop (with Compose), Python 3.12 or newer and Git. Everything runs on your laptop.
+Needs Docker Desktop (with Compose), Python 3.12 (the course pins 3.12; see `.python-version`) and Git. Everything runs on your laptop.
 
 ```bash
 docker compose up -d --wait          # PostgreSQL 16; raw schema and batch ledger created
-python3 -m venv .venv
+python3.12 -m venv .venv          # Windows: py -3.12 -m venv .venv
 source .venv/bin/activate            # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
 ```
